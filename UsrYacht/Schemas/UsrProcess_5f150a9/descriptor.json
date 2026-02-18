@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "c730a8a1-9082-4462-9f39-60e4887cdd8b",
+    "Name": "UsrProcess_5f150a9",
+    "ModifiedOnUtc": "\/Date(1771404143000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "NewBusinessProcess",
+    "DependsOn": []
+  }
+}
