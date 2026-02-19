@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "57576585-dc39-48f6-bd8c-cb8ba6126f33",
+    "Name": "UsrVwContactAgeDays",
+    "ModifiedOnUtc": "\/Date(1771491720000)\/",
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Age in days vew for contacts",
+    "DependsOn": []
+  }
+}

@@ -13,6 +13,7 @@
       "FJ1": [],
       "IJ1": true,
       "BK8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+      "IJ8": true,
       "IJ10": true,
       "BK15": [],
       "BK37": {
@@ -39,6 +40,7 @@
           "A5": "801597c7-7cbf-4fc5-b6bc-ef64b881fc20",
           "BL7": "11a47caf-a0d5-41fa-a274-a0b11f77447a",
           "BL8": "c730a8a1-9082-4462-9f39-60e4887cdd8b",
+          "BM1": 0,
           "BM4": [
             {
               "BL1": "Terrasoft.Core.Process.ProcessSchemaLane",
@@ -73,7 +75,8 @@
           "BL8": "c730a8a1-9082-4462-9f39-60e4887cdd8b",
           "BN2": "31;31",
           "BO3": true,
-          "FC1": []
+          "FC1": [],
+          "ED1": false
         },
         {
           "BL1": "Terrasoft.Core.Process.ProcessSchemaTerminateEvent",

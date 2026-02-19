@@ -1,0 +1,10 @@
+= MetaData.Schema.UId "b7e04316-9938-4b5e-a655-1d6aae8ad932"
+= MetaData.Schema.A2 "UsrYacht_MobileFormPage"
+= MetaData.Schema.A5 "d484d861-d8e5-4a3f-84ad-1d9256189431"
+~ MetaData.Schema.B2 ["34958526-4162-4252-aedd-e813023f2dc9","a3d21e7d-9f5c-4496-9ba9-1b8c1b405774","f0284ba9-79f1-4fa5-9bd3-38d7b150b3f3","f1bc327d-fe9f-4c96-af2b-bfc4a217bdd0"]
+= MetaData.Schema.B6 "a00051f4-cde3-4f3f-b08e-c5ad1a5c735a"
+= MetaData.Schema.HD1 "019c694a-1a3b-4812-b2e5-219b326061ae"
+= MetaData.Schema.HD6 "null"
+- MetaData.Schema.B7
+- MetaData.Schema.HD12
++ MetaData.Schema.B7 false
