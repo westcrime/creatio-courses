@@ -3,6 +3,9 @@
 	<Group Type="String">
 		<Items>
 			<Item Name="Caption" Value="Yacht form page" />
+			<Item Name="LocalizableStrings.addRecord_p8umwqp_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_riof4n3_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_tt9p1j9_caption.Value" Value="Add new" />
 		</Items>
 	</Group>
 </Resources>
